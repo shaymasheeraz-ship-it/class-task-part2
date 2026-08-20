@@ -1,11 +1,20 @@
+
+
 .first{
     background-color: #E4A8ED;
 }
 .owj{
     background-color: #E4A8ED;
 }
+.sec{
+    background-color: #f6f2ff;
+}
 .buy{
     background-color: #AF25DE;
+}
+.image150{
+    max-width: 100%;
+    width: auto;
 }
 .div2{
     background-color: #ABDADC;
@@ -15,4 +24,13 @@
 }
 .succ{
     width: 438px;
+}
+.desserttext{
+    color:#780A0A;
+}
+.cup{
+color:#a44df3;
+}
+.cup2{
+    color: #7a71ee;
 }
